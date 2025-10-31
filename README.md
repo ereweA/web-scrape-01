@@ -8,6 +8,6 @@ Export the scraped data to either products.csv or products.json
 
 Requirements:
 
-httpx for making asynchronous HTTP requests.
+httpx for making HTTP requests
 
-selectolax for fast HTML parsing.
+selectolax for HTML parsing
